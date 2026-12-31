@@ -1,0 +1,2 @@
+spawn vax780.exe install.ini
+expect "# "
